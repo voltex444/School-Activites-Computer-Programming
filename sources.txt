@@ -1,0 +1,4 @@
+https://developer.spotify.com/personal/documentation/web-api/concepts/api-calls
+https://developer.spotify.com/personal/documentation/web-api/reference/get-playlists-items
+https://developer.spotify.com/personal/documentation/web-api/reference/remove-items-playlist
+https://support.spotify.com/ph-tl/article/listen-offline/
